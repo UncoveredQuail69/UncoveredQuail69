@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi all, I'm UncoveredQuail69 🌙
 
-<!--
-**UncoveredQuail69/UncoveredQuail69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · native Finnish, learning German
 
-Here are some ideas to get you started:
+> Hey. Embedded systems developer, Bash enjoyer. Speaks Latvian & German. Java & Kotlin tinkerer. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Learning Elixir and Kotlin
+- 🧪 Exploring CSS
+- 🔨 Building a small CLI tool
+- C
+- Go
+- Swift
+- Lua
+- C & Linux
+- Dart
+- Julia
+- Into cycling
+- Trying to keep the plants alive
+- ⚡ Enjoys self-hosting and martial arts
+- 💬 Ask me about testing
